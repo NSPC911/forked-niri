@@ -17,6 +17,8 @@ fn repeat_bind(keysym: Keysym, action: Action) -> Bind {
         allow_when_locked: false,
         allow_inhibiting: false,
         hotkey_overlay_title: None,
+        sensitivity: None,
+        natural_scroll: false,
     }
 }
 
