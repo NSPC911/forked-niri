@@ -15,7 +15,7 @@ use crate::niri::ActiveSwipeBind;
 const TOUCHPAD_DEFAULT_SENSITIVITY: f64 = 1.0;
 use niri_config::{
     Action, Bind, Binds, BoundAction, Config, Key, ModKey, Modifiers, MruDirection, MruFilter,
-    PinchDirection, SwipeDirection, MruScope, SwitchBinds, Trigger, WorkspaceReference,
+    MruScope, PinchDirection, SwipeDirection, SwitchBinds, Trigger, WorkspaceReference,
     MAX_FINGERS, MIN_FINGERS,
 };
 use niri_ipc::LayoutSwitchTarget;
